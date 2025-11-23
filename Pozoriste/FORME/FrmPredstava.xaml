@@ -1,0 +1,26 @@
+﻿<Window x:Class="Pozoriste.FORME.FrmPredstava"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pozoriste.FORME"
+        mc:Ignorable="d"
+        Title="Dodaj/Izmjeni predstavu" Height="400" Width="450">
+    <Window.Background>
+        <ImageBrush ImageSource="istockphoto-1135638647-170667a.jpg"/>
+    </Window.Background>
+    <Grid>
+        <Label Content="       DODAJ&#xD;&#xA;IZMJENI PREDSTAVU" HorizontalAlignment="Left" Margin="145,19,0,0" VerticalAlignment="Top" FontWeight="Bold" FontFamily="Rockwell Condensed" FontSize="22"/>
+        <Label Content="BROJ SALE" HorizontalAlignment="Left" Margin="30,90,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="DATUM&#xD;&#xA;PREDSTAVE" HorizontalAlignment="Left" Margin="30,150,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="POZORISNI&#xD;&#xA;KOMAD" HorizontalAlignment="Left" Margin="30,210,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="BROJ&#xD;&#xA;REPERTOARA" HorizontalAlignment="Left" Margin="30,270,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <TextBox x:Name="txtBrojPredstave" HorizontalAlignment="Left" Height="23" Margin="145,90,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="252" FontFamily="Arial Black"/>
+        <DatePicker x:Name="dpDatumPredstave" HorizontalAlignment="Left" Margin="145,151,0,0" VerticalAlignment="Top" Width="252" FontFamily="Arial Black"/>
+        <ComboBox x:Name="cbPozorisniKomad" HorizontalAlignment="Left" Margin="145,210,0,0" VerticalAlignment="Top" Width="252" DisplayMemberPath="nazivDjela" SelectedValuePath="umjetnickoDjeloID" FontFamily="Arial Black"/>
+        <ComboBox x:Name="cbBrRepertoaraPredstave" HorizontalAlignment="Left" Margin="145,270,0,0" VerticalAlignment="Top" Width="252" DisplayMemberPath="brPredstava" SelectedValuePath="repertoarID" FontFamily="Arial Black"/>
+        <Button x:Name="btnOtkaziPredstavu" Content="OTKAZI" HorizontalAlignment="Left" Margin="145,316,0,0" VerticalAlignment="Top" Width="100" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling" Height="41" Click="btnOtkaziPredstavu_Click"/>
+        <Button x:Name="btnSacuvajPredstavu" Content="SACUVAJ" HorizontalAlignment="Left" Margin="297,316,0,0" VerticalAlignment="Top" Width="100" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling" Height="41" Click="btnSacuvajPredstavu_Click"/>
+
+    </Grid>
+</Window>

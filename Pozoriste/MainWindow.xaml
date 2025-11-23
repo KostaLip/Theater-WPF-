@@ -1,0 +1,29 @@
+﻿<Window x:Class="Pozoriste.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pozoriste"
+        mc:Ignorable="d"
+        Title="Prijavljivanje" Height="350" Width="450">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="istockphoto-1135638647-170667a.jpg"/>
+        </Grid.Background>
+        <Label x:Name="lblPrijava" Content="PRIJAVLJIVANJE&#xD;&#xA;" HorizontalAlignment="Center" Margin="15,10,5.333,0" Width="323" Height="50" FontFamily="Rockwell Condensed" FontSize="36" VerticalAlignment="Top" HorizontalContentAlignment="Center"/>
+        <Label Content="IME" HorizontalAlignment="Left" Margin="38,89,0,0" VerticalAlignment="Top" Width="120" Height="54" FontSize="20" VerticalContentAlignment="Center" Background="{x:Null}" FontFamily="Felix Titling" FontWeight="Bold" FontStyle="Italic"/>
+        <Label Content="JMBG" HorizontalAlignment="Left" Margin="38,163,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.641,0.628" Width="120" Height="54" Background="{x:Null}" FontSize="20" VerticalContentAlignment="Center" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling"/>
+        <TextBox x:Name="txtIME" HorizontalAlignment="Left" Height="54" Margin="158,89,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="260" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" Foreground="#FF6C4040"/>
+        <TextBox x:Name="txtJMBG" HorizontalAlignment="Left" Height="54" Margin="158,163,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="260" FontSize="16" FontWeight="Bold" FontFamily="Arial Black" Foreground="#FF5C2929" Background="White">
+            <TextBox.SelectionBrush>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black" Offset="0.476"/>
+                    <GradientStop Color="White" Offset="0.338"/>
+                </LinearGradientBrush>
+            </TextBox.SelectionBrush>
+        </TextBox>
+        <Button x:Name="btnRegistracija" Content="REGISTRUJ SE" HorizontalAlignment="Left" Margin="38,242,0,0" VerticalAlignment="Top" Width="120" Height="45" FontWeight="Bold" FontFamily="Felix Titling" FontStyle="Italic" Click="Button_Click_1"/>
+        <Button x:Name="btnPrijava" Content="PRIJAVI SE" HorizontalAlignment="Left" Margin="259,242,0,0" VerticalAlignment="Top" Width="139" Height="45" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling" Click="Button_Click"/>
+        <CheckBox x:Name="cbAdmin" Content="ADMIN" HorizontalAlignment="Left" Margin="173,257,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling" Cursor="Arrow"/>
+    </Grid>
+</Window>

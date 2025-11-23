@@ -1,0 +1,30 @@
+﻿<Window x:Class="Pozoriste.FORME.FrmGlumac"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pozoriste.FORME"
+        mc:Ignorable="d"
+        Title="Dodaj/Izmjeni glumca" Height="550" Width="500">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="istockphoto-1135638647-170667a.jpg"/>
+        </Grid.Background>
+        <Label Content="     DODAJ&#xD;&#xA;IZMJENI GLUMCA" HorizontalAlignment="Left" Margin="167,16,0,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="24" FontFamily="Rockwell Condensed"/>
+        <Label Content="IME" HorizontalAlignment="Left" Margin="30,90,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="PREZIME" HorizontalAlignment="Left" Margin="30,150,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="ADRESA" HorizontalAlignment="Left" Margin="30,210,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="GRAD" HorizontalAlignment="Left" Margin="30,270,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="KONTAKT" HorizontalAlignment="Left" Margin="30,330,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="PREDSTAVA" HorizontalAlignment="Left" Margin="30,390,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Button x:Name="btnOtkaziGlum" Content="OTKAZI" HorizontalAlignment="Left" Margin="167,441,0,0" VerticalAlignment="Top" Width="100" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling" Height="50" Click="btnOtkaziGlum_Click"/>
+        <Button x:Name="btnSacuvajGlum" Content="SACUVAJ" HorizontalAlignment="Left" Margin="330,441,0,0" VerticalAlignment="Top" Width="100" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling" Height="50" Click="btnSacuvajGlum_Click"/>
+        <TextBox x:Name="txtImeGlum" HorizontalAlignment="Left" Height="23" Margin="167,90,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="263" FontWeight="Bold" FontFamily="Arial Black"/>
+        <TextBox x:Name="txtPrezimeGlum" HorizontalAlignment="Left" Height="23" Margin="167,150,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="263" FontWeight="Bold" FontFamily="Arial Black"/>
+        <TextBox x:Name="txtAdresaGlum" HorizontalAlignment="Left" Height="23" Margin="167,210,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="263" FontWeight="Bold" FontFamily="Arial Black"/>
+        <TextBox x:Name="txtGradGlum" HorizontalAlignment="Left" Height="23" Margin="167,270,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="263" FontWeight="Bold" FontFamily="Arial Black"/>
+        <TextBox x:Name="txtKontaktGlum" HorizontalAlignment="Left" Height="23" Margin="167,330,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="263" FontWeight="Bold" FontFamily="Arial Black"/>
+        <ComboBox x:Name="cbPredstavaGlum" HorizontalAlignment="Left" Margin="167,390,0,0" VerticalAlignment="Top" Width="263" FontWeight="Bold" FontFamily="Arial Black" DisplayMemberPath="brSale" SelectedValuePath="predstavaID"/>
+
+    </Grid>
+</Window>

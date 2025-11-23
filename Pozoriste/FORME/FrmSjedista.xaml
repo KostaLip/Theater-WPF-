@@ -1,0 +1,26 @@
+﻿<Window x:Class="Pozoriste.FORME.FrmSjedista"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pozoriste.FORME"
+        mc:Ignorable="d"
+        Title="Dodaj/Izmjeni sjediste" Height="450" Width="400">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="istockphoto-1135638647-170667a.jpg"/>
+        </Grid.Background>
+        <Label Content="      DODAJ&#xD;&#xA;IZMJENI SJEDISTE" HorizontalAlignment="Left" Margin="139,28,0,0" VerticalAlignment="Top" FontWeight="Bold" FontFamily="Rockwell Condensed" FontSize="22"/>
+        <Label Content="BROJ SJEDISTA" HorizontalAlignment="Left" Margin="30,100,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="TIP SJEDISTA" HorizontalAlignment="Left" Margin="30,160,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="ZAUZETO" HorizontalAlignment="Left" Margin="30,220,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="PREDSTAVA" HorizontalAlignment="Left" Margin="30,280,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <TextBox x:Name="txtBrojSjedista" HorizontalAlignment="Left" Height="23" Margin="139,100,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="217" FontFamily="Arial Black"/>
+        <TextBox x:Name="txtTipSjedista" HorizontalAlignment="Left" Height="23" Margin="139,160,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="217" FontFamily="Arial Black"/>
+        <CheckBox x:Name="cbxZauzeto" Content="" HorizontalAlignment="Left" Margin="258,220,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="cbSjedistaPredstave" HorizontalAlignment="Left" Margin="139,280,0,0" VerticalAlignment="Top" Width="217" DisplayMemberPath="brSale" SelectedValuePath="predstavaID" FontFamily="Arial Black"/>
+        <Button x:Name="btnOtkaziSjediste" Content="OTKAZI" HorizontalAlignment="Left" Margin="139,340,0,0" VerticalAlignment="Top" Width="100" Height="50" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling" Click="btnOtkaziSjediste_Click"/>
+        <Button x:Name="btnSacuvajSjediste" Content="SACUVAJ" HorizontalAlignment="Left" Margin="258,340,0,0" VerticalAlignment="Top" Width="98" Height="50" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling" Click="btnSacuvajSjediste_Click"/>
+
+    </Grid>
+</Window>

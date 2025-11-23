@@ -1,0 +1,26 @@
+﻿<Window x:Class="Pozoriste.FORME.FrmUmjetnickoDjelo"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pozoriste.FORME"
+        mc:Ignorable="d"
+        Title="Dodaj/Izmjeni umjetnicko djelo" Height="430" Width="400">
+    <Window.Background>
+        <ImageBrush ImageSource="istockphoto-1135638647-170667a.jpg"/>
+    </Window.Background>
+    <Grid>
+        <Label Content="     DODAJ&#xA;IZMJENI DJELO" HorizontalAlignment="Left" Margin="146,25,0,0" VerticalAlignment="Top" FontWeight="Bold" FontFamily="Rockwell Condensed" FontSize="22"/>
+        <Label Content="NAZIV" HorizontalAlignment="Left" Margin="30,90,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="ZANR" HorizontalAlignment="Left" Margin="30,150,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="GODINA&#xD;&#xA;NASTANKA" HorizontalAlignment="Left" Margin="30,210,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <Label Content="PISAC" HorizontalAlignment="Left" Margin="30,280,0,0" VerticalAlignment="Top" FontWeight="Bold" FontStyle="Italic" FontSize="14" FontFamily="Felix Titling"/>
+        <TextBox x:Name="txtNazivDjela" HorizontalAlignment="Left" Height="23" Margin="146,92,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="201" FontFamily="Arial Black"/>
+        <TextBox x:Name="txtZanrDjela" HorizontalAlignment="Left" Height="23" Margin="146,150,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="201" FontFamily="Arial Black"/>
+        <DatePicker x:Name="dpGodinaNastankaDjela" HorizontalAlignment="Left" Margin="146,211,0,0" VerticalAlignment="Top" Width="201" FontFamily="Arial Black"/>
+        <ComboBox x:Name="cbPisacDjela" HorizontalAlignment="Left" Margin="146,280,0,0" VerticalAlignment="Top" Width="201" DisplayMemberPath="prezimePisca" SelectedValuePath="pisacID" FontFamily="Arial Black"/>
+        <Button x:Name="btnOtkaziDjleo" Content="OTKAZI" HorizontalAlignment="Left" Margin="94,323,0,0" VerticalAlignment="Top" Width="100" Height="50" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling" Click="btnOtkaziDjleo_Click"/>
+        <Button x:Name="btnSacuvajDjelo" Content="SACUVAJ" HorizontalAlignment="Left" Margin="247,323,0,0" VerticalAlignment="Top" Width="100" Height="50" FontWeight="Bold" FontStyle="Italic" FontFamily="Felix Titling" Click="btnSacuvajDjelo_Click"/>
+
+    </Grid>
+</Window>
